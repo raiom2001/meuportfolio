@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════ SEO ═══════════════ -->
+  <title>Guilherme Macena | Desenvolvedor Full Stack – São Paulo SP</title>
+  <meta name="description" content="Guilherme Macena, Desenvolvedor Full Stack em São Paulo-SP. Sites profissionais para clínicas odontológicas, estéticas e empresas. Formado em ADS, pós em Back-end e Front-end. Solicite seu orçamento." />
+  <meta name="keywords" content="desenvolvedor full stack são paulo, criação de site são paulo, site para clinica odontologica, site para clinica estetica, desenvolvedor web são paulo sp, portfolio guilherme macena" />
+  <meta name="author" content="Guilherme Macena" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.guilhermemacena.dev/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Guilherme Macena | Desenvolvedor Full Stack" />
+  <meta property="og:description" content="Sites modernos e profissionais para clínicas e empresas em São Paulo-SP." />
+  <meta property="og:url"         content="https://www.guilhermemacena.dev/" />
+  <meta property="og:image"       content="https://www.guilhermemacena.dev/og.jpg" />
+
+  <!-- Schema.org Person + ProfessionalService -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Guilherme Macena",
+    "jobTitle": "Desenvolvedor Full Stack",
+    "url": "https://www.guilhermemacena.dev",
+    "telephone": "+55-14-9XXXX-XXXX",
+    "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR" },
+    "alumniOf": [
+      { "@type": "EducationalOrganization", "name": "Graduação em Análise e Desenvolvimento de Sistemas" },
+      { "@type": "EducationalOrganization", "name": "Pós-graduação em Desenvolvimento Back-end" },
+      { "@type": "EducationalOrganization", "name": "Pós-graduação em Desenvolvimento Front-end" }
+    ],
+    "knowsAbout": ["HTML","CSS","JavaScript","Tailwind CSS","Python","Flask","SQL","Web Design","SEO"],
+    "sameAs": [
+      "https://www.linkedin.com/in/guilherme-macena-2157a618a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "https://github.com/raiom2001?tab=repositories"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- DaisyUI + Tailwind -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg:      '#0B0F1A',
+            surface: '#111827',
+            card:    '#161D2F',
+            border:  '#1E2D45',
+            navy:    '#1A2C4E',
+            violet:  { DEFAULT: '#7C3AED', light: '#A78BFA', glow: 'rgba(124,58,237,0.25)' },
+            cyan:    { DEFAULT: '#06B6D4', light: '#67E8F9', glow: 'rgba(6,182,212,0.25)' },
+            slate:   { DEFAULT: '#94A3B8', light: '#CBD5E1' },
+          },
+          fontFamily: {
+            sans: ['Space Grotesk', 'sans-serif'],
+            mono: ['Fira Code', 'monospace'],
+          },
+          backgroundImage: {
+            'grad-main':   'linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%)',
+            'grad-violet': 'linear-gradient(135deg, #7C3AED, #A78BFA)',
+            'grad-cyan':   'linear-gradient(135deg, #06B6D4, #67E8F9)',
+            'grad-card':   'linear-gradient(145deg, #161D2F, #1A2C4E)',
+          },
+          boxShadow: {
+            violet: '0 0 32px rgba(124,58,237,0.3)',
+            cyan:   '0 0 32px rgba(6,182,212,0.3)',
+            card:   '0 8px 40px rgba(0,0,0,0.4)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ─── BASE ─────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: 'Space Grotesk', sans-serif; background: #0B0F1A; color: #CBD5E1; overflow-x: hidden; }
+
+    /* ─── SCROLLBAR ─────────────────────────── */
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: #0B0F1A; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(#7C3AED, #06B6D4); border-radius: 10px; }
+
+    /* ─── GRADIENT TEXT ─────────────────────── */
+    .text-grad { background: linear-gradient(90deg, #A78BFA, #06B6D4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .text-grad-v { background: linear-gradient(90deg, #7C3AED, #A78BFA); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+    /* ─── NOISE GRAIN HERO ──────────────────── */
+    .hero-grain::before {
+      content: ''; position: absolute; inset: 0; z-index: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    /* ─── GRID LINES BG ─────────────────────── */
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(124,58,237,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(124,58,237,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* ─── GLOW ORBS ─────────────────────────── */
+    .orb { position: absolute; border-radius: 50%; filter: blur(80px); pointer-events: none; z-index: 0; }
+    .orb-v { background: rgba(124,58,237,0.18); }
+    .orb-c { background: rgba(6,182,212,0.12); }
+
+    /* ─── NAVBAR ────────────────────────────── */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 9000;
+      background: rgba(11,15,26,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(124,58,237,0.15);
+      transition: box-shadow 0.3s ease;
+    }
+    #navbar.scrolled { box-shadow: 0 4px 32px rgba(124,58,237,0.12); }
+
+    .nav-link {
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em;
+      text-transform: uppercase; color: #94A3B8; text-decoration: none;
+      position: relative; transition: color 0.3s; padding-bottom: 3px;
+    }
+    .nav-link::after {
+      content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 1.5px;
+      background: linear-gradient(90deg, #7C3AED, #06B6D4);
+      transition: width 0.3s ease; border-radius: 2px;
+    }
+    .nav-link:hover { color: #A78BFA; }
+    .nav-link:hover::after { width: 100%; }
+
+    #mob-menu { display: none; background: rgba(11,15,26,0.97); border-top: 1px solid rgba(124,58,237,0.15); }
+    #mob-menu.open { display: block; }
+
+    /* ─── BUTTONS ───────────────────────────── */
+    .btn-grad {
+      background: linear-gradient(135deg, #7C3AED, #06B6D4);
+      color: #fff; border: none; border-radius: 0.75rem;
+      font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+      letter-spacing: 0.04em; padding: 0.85rem 2rem; cursor: pointer;
+      transition: all 0.3s ease; box-shadow: 0 8px 28px rgba(124,58,237,0.35);
+      display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+    .btn-grad:hover { transform: translateY(-3px); box-shadow: 0 14px 40px rgba(124,58,237,0.5); filter: brightness(1.08); }
+
+    .btn-outline-grad {
+      background: transparent; color: #A78BFA;
+      border: 1.5px solid rgba(124,58,237,0.5); border-radius: 0.75rem;
+      font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+      letter-spacing: 0.04em; padding: 0.85rem 2rem; cursor: pointer;
+      transition: all 0.3s ease; display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+    .btn-outline-grad:hover { border-color: #7C3AED; background: rgba(124,58,237,0.1); transform: translateY(-2px); }
+
+    /* ─── BADGE ─────────────────────────────── */
+    .badge-tech {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(124,58,237,0.1); border: 1px solid rgba(124,58,237,0.3);
+      color: #A78BFA; font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      padding: 0.35rem 1rem; border-radius: 2rem;
+    }
+
+    /* ─── TYPING CURSOR ─────────────────────── */
+    .cursor { display: inline-block; width: 2px; height: 1em; background: #06B6D4; animation: blink 1s steps(1) infinite; vertical-align: text-bottom; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+
+    /* ─── SKILL PILLS ───────────────────────── */
+    .skill-pill {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: #161D2F; border: 1px solid rgba(124,58,237,0.2);
+      color: #CBD5E1; font-size: 0.8rem; font-weight: 600;
+      padding: 0.55rem 1.1rem; border-radius: 0.6rem;
+      transition: all 0.3s ease; cursor: default;
+    }
+    .skill-pill:hover { border-color: #7C3AED; background: rgba(124,58,237,0.1); color: #A78BFA; transform: translateY(-2px); box-shadow: 0 4px 16px rgba(124,58,237,0.2); }
+    .skill-pill.front:hover { border-color: #06B6D4; background: rgba(6,182,212,0.1); color: #67E8F9; box-shadow: 0 4px 16px rgba(6,182,212,0.2); }
+
+    /* ─── PROJECT CARDS ─────────────────────── */
+    .proj-card {
+      background: #161D2F; border: 1px solid rgba(124,58,237,0.15);
+      border-radius: 1.25rem; overflow: hidden;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .proj-card:hover { transform: translateY(-8px); border-color: rgba(124,58,237,0.5); box-shadow: 0 24px 64px rgba(124,58,237,0.2); }
+    .proj-card .proj-img { width: 100%; height: 200px; object-fit: cover; transition: transform 0.55s ease; }
+    .proj-card:hover .proj-img { transform: scale(1.05); }
+    .proj-iframe-wrap { width: 100%; height: 200px; overflow: hidden; position: relative; background: #0B0F1A; }
+    .proj-iframe-wrap iframe { width: 200%; height: 200%; transform: scale(0.5); transform-origin: top left; border: none; pointer-events: none; }
+    .proj-iframe-overlay { position: absolute; inset: 0; z-index: 1; cursor: pointer; }
+
+    /* ─── TIMELINE ──────────────────────────── */
+    .tl-line { width: 2px; background: linear-gradient(180deg, #7C3AED, #06B6D4); flex-shrink: 0; }
+    .tl-dot { width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(135deg, #7C3AED, #06B6D4); flex-shrink: 0; box-shadow: 0 0 12px rgba(124,58,237,0.6); }
+
+    /* ─── STAT CARD ─────────────────────────── */
+    .stat-card { background: linear-gradient(145deg, #161D2F, #1A2C4E); border: 1px solid rgba(124,58,237,0.2); border-radius: 1.25rem; }
+
+    /* ─── FORM ──────────────────────────────── */
+    .f-in {
+      background: #111827; border: 1.5px solid rgba(124,58,237,0.2);
+      border-radius: 0.75rem; padding: 0.85rem 1rem;
+      font-family: 'Space Grotesk', sans-serif; font-size: 0.875rem;
+      width: 100%; color: #CBD5E1; outline: none; transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .f-in:focus { border-color: #7C3AED; box-shadow: 0 0 0 3px rgba(124,58,237,0.15); }
+    .f-in::placeholder { color: #475569; }
+    .f-in option { background: #111827; }
+
+    /* ─── WHATSAPP FLOAT ────────────────────── */
+    .wa-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 9999; }
+    .wa-float a { display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: #25D366; border-radius: 50%; box-shadow: 0 8px 28px rgba(37,211,102,0.4); font-size: 1.75rem; color: #fff; text-decoration: none; animation: waP 2.5s infinite; transition: transform 0.3s; }
+    .wa-float a:hover { transform: scale(1.1); animation: none; }
+    .wa-tip { position: absolute; right: 72px; top: 50%; transform: translateY(-50%); background: #161D2F; border: 1px solid rgba(124,58,237,0.3); color: #CBD5E1; font-size: 0.75rem; font-weight: 600; white-space: nowrap; padding: 0.4rem 0.85rem; border-radius: 0.5rem; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+    .wa-float:hover .wa-tip { opacity: 1; }
+    @keyframes waP { 0%,100%{transform:scale(1)} 50%{transform:scale(1.07)} }
+
+    /* ─── SCROLL TOP ────────────────────────── */
+    .scroll-top { position: fixed; bottom: 6rem; right: 2.1rem; z-index: 9998; opacity: 0; pointer-events: none; transition: opacity 0.4s; }
+    .scroll-top.show { opacity: 1; pointer-events: all; }
+
+    /* ─── GLOW BORDER ───────────────────────── */
+    .glow-border-v { box-shadow: 0 0 0 1px rgba(124,58,237,0.3), 0 0 24px rgba(124,58,237,0.12); }
+    .glow-border-c { box-shadow: 0 0 0 1px rgba(6,182,212,0.3), 0 0 24px rgba(6,182,212,0.12); }
+
+    /* ─── CODE BLOCK ────────────────────────── */
+    .code-block { font-family: 'Fira Code', monospace; font-size: 0.78rem; background: #0B0F1A; border: 1px solid rgba(124,58,237,0.2); border-radius: 0.75rem; padding: 1.25rem 1.5rem; line-height: 1.8; overflow-x: auto; }
+    .code-kw  { color: #A78BFA; }
+    .code-fn  { color: #67E8F9; }
+    .code-str { color: #86EFAC; }
+    .code-cm  { color: #475569; }
+    .code-num { color: #FCA5A5; }
+
+    /* ─── PROGRESS BAR ──────────────────────── */
+    .prog-bar { height: 4px; border-radius: 2px; background: #1E2D45; overflow: hidden; }
+    .prog-fill { height: 100%; border-radius: 2px; background: linear-gradient(90deg, #7C3AED, #06B6D4); transform-origin: left; transform: scaleX(0); transition: transform 1.2s cubic-bezier(.22,1,.36,1); }
+    .prog-fill.animate { transform: scaleX(1); }
+
+    /* ─── SECTION DIVIDER ───────────────────── */
+    .sec-div { height: 1px; background: linear-gradient(90deg, transparent, rgba(124,58,237,0.3), rgba(6,182,212,0.3), transparent); }
+
+    @media (max-width: 768px) { .hero-section { min-height: 100svh; } }
+  </style>
+</head>
+
+<body class="bg-bg">
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<header id="navbar">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-2.5 group">
+      <div class="w-8 h-8 rounded-lg bg-grad-main flex items-center justify-center shadow-violet group-hover:scale-110 transition-transform">
+        <span class="font-mono text-white text-xs font-bold">&lt;/&gt;</span>
+      </div>
+      <div>
+        <span class="font-bold text-white text-sm tracking-tight">Guilherme<span class="text-grad"> Macena</span></span>
+        <span class="block text-[0.58rem] text-slate tracking-[0.18em] uppercase">Full Stack Dev</span>
+      </div>
+    </a>
+
+    <!-- Desktop links -->
+    <div class="hidden lg:flex items-center gap-7">
+      <a href="#sobre"      class="nav-link">Sobre</a>
+      <a href="#habilidades" class="nav-link">Skills</a>
+      <a href="#servicos"   class="nav-link">Serviços</a>
+      <a href="#portfolio"  class="nav-link">Portfólio</a>
+      <a href="#formacao"   class="nav-link">Formação</a>
+      <a href="#contato"    class="nav-link">Contato</a>
+    </div>
+
+    <!-- CTA + Hamburger -->
+    <div class="flex items-center gap-3">
+      <a href="https://www.linkedin.com/in/guilherme-macena-2157a618a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener"
+         class="hidden sm:flex items-center gap-1.5 text-slate hover:text-violet transition-colors text-sm font-semibold">
+        <i class="fa-brands fa-linkedin text-base"></i>
+        <span class="hidden md:block">LinkedIn</span>
+      </a>
+      <a href="https://wa.me/5521969853839?text=Olá%20Guilherme!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar."
+         target="_blank" rel="noopener"
+         class="btn-grad text-sm py-2 px-4 hidden sm:flex">
+        <i class="fa-solid fa-paper-plane text-xs"></i> Orçamento
+      </a>
+      <button id="menu-btn" class="lg:hidden w-9 h-9 flex flex-col justify-center items-center gap-[5px] rounded-lg hover:bg-surface transition-colors" aria-label="Menu">
+        <span class="w-5 h-0.5 bg-slate rounded transition-all duration-300"></span>
+        <span class="w-5 h-0.5 bg-slate rounded transition-all duration-300"></span>
+        <span class="w-4 h-0.5 bg-slate rounded transition-all duration-300"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mob-menu" class="px-6 py-4 space-y-1">
+    <a href="#sobre"       class="block nav-link py-2.5 border-b border-border">Sobre</a>
+    <a href="#habilidades" class="block nav-link py-2.5 border-b border-border">Skills</a>
+    <a href="#servicos"    class="block nav-link py-2.5 border-b border-border">Serviços</a>
+    <a href="#portfolio"   class="block nav-link py-2.5 border-b border-border">Portfólio</a>
+    <a href="#formacao"    class="block nav-link py-2.5 border-b border-border">Formação</a>
+    <a href="#contato"     class="block nav-link py-2.5 border-b border-border">Contato</a>
+    <div class="flex gap-3 pt-3">
+      <a href="https://www.linkedin.com/in/guilherme-macena-2157a618a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener"
+         class="btn-outline-grad text-sm py-2 px-4 flex-1 justify-center">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://wa.me/5521969853839" target="_blank" rel="noopener"
+         class="btn-grad text-sm py-2 px-4 flex-1 justify-center">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero" class="hero-section relative min-h-screen flex items-center grid-bg hero-grain overflow-hidden pt-20">
+
+  <!-- Orbs -->
+  <div class="orb orb-v w-96 h-96 top-10 -left-32"></div>
+  <div class="orb orb-c w-72 h-72 bottom-20 right-0"></div>
+  <div class="orb orb-v w-64 h-64 top-1/2 right-1/4 opacity-50"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-16 grid lg:grid-cols-2 gap-12 items-center w-full">
+
+    <!-- Left: texto -->
+    <div>
+      <div class="badge-tech mb-6" data-aos="fade-down" data-aos-duration="700">
+        <span class="w-1.5 h-1.5 rounded-full bg-cyan animate-pulse"></span>
+        Disponível para novos projetos
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4"
+          data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+        Olá, eu sou<br />
+        <span class="text-grad">Guilherme</span><br />
+        <span class="text-white">Macena</span>
+      </h1>
+
+      <!-- Typing -->
+      <div class="font-mono text-cyan text-base sm:text-lg mb-6 h-7"
+           data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+        <span id="typed"></span><span class="cursor"></span>
+      </div>
+
+      <p class="text-slate-light text-sm sm:text-base leading-relaxed mb-8 max-w-lg"
+         data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+        Desenvolvedor Full Stack formado em ADS, com pós-graduação em <strong class="text-white">Back-end</strong> e <strong class="text-white">Front-end</strong>. Transformo ideias em sites modernos, rápidos e que realmente vendem — para clínicas, empresas e sistemas robustos.
+      </p>
+
+      <div class="flex flex-wrap gap-3 mb-8"
+           data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+        <a href="#portfolio" class="btn-grad text-sm">
+          <i class="fa-solid fa-eye text-xs"></i> Ver Portfólio
+        </a>
+        <a href="#contato" class="btn-outline-grad text-sm">
+          <i class="fa-solid fa-message text-xs"></i> Falar Comigo
+        </a>
+      </div>
+
+      <!-- Social strip -->
+      <div class="flex items-center gap-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
+        <a href="https://www.linkedin.com/in/guilherme-macena-2157a618a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener"
+           class="w-9 h-9 rounded-lg bg-surface border border-border flex items-center justify-center text-slate hover:text-violet hover:border-violet transition-all duration-300">
+          <i class="fa-brands fa-linkedin text-sm"></i>
+        </a>
+        <a href="https://github.com/raiom2001?tab=repositories" target="_blank" rel="noopener"
+           class="w-9 h-9 rounded-lg bg-surface border border-border flex items-center justify-center text-slate hover:text-violet hover:border-violet transition-all duration-300">
+          <i class="fa-brands fa-github text-sm"></i>
+        </a>
+        <a href="https://wa.me/5521969853839" target="_blank" rel="noopener"
+           class="w-9 h-9 rounded-lg bg-surface border border-border flex items-center justify-center text-slate hover:text-green-400 hover:border-green-400 transition-all duration-300">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+        </a>
+        
+      </div>
+    </div>
+
+    <!-- Right: code block animado -->
+    <div class="hidden lg:block" data-aos="fade-left" data-aos-duration="900" data-aos-delay="200">
+      <div class="relative">
+        <!-- Window chrome -->
+        <div class="bg-surface border border-border rounded-xl overflow-hidden shadow-card glow-border-v">
+          <div class="flex items-center gap-2 px-4 py-3 border-b border-border bg-card">
+            <div class="w-3 h-3 rounded-full bg-red-500/70"></div>
+            <div class="w-3 h-3 rounded-full bg-yellow-500/70"></div>
+            <div class="w-3 h-3 rounded-full bg-green-500/70"></div>
+            <span class="ml-3 text-xs text-slate font-mono">portfolio.py</span>
+          </div>
+          <div class="code-block text-xs sm:text-sm">
+<span class="code-cm"># 🚀 Guilherme Macena — Full Stack Dev</span>
+<br /><br />
+<span class="code-kw">class</span> <span class="code-fn">Developer</span>:
+<br />&nbsp;&nbsp;<span class="code-kw">def</span> <span class="code-fn">__init__</span>(self):
+<br />&nbsp;&nbsp;&nbsp;&nbsp;self.name    = <span class="code-str">"Guilherme Macena"</span>
+<br />&nbsp;&nbsp;&nbsp;&nbsp;self.role    = <span class="code-str">"Full Stack Developer"</span>
+<br />&nbsp;&nbsp;&nbsp;&nbsp;self.city    = <span class="code-str">"São Paulo, SP 🇧🇷"</span>
+<br />&nbsp;&nbsp;&nbsp;&nbsp;self.degree  = <span class="code-str">"ADS + 2 Pós-Graduações"</span>
+<br />&nbsp;&nbsp;&nbsp;&nbsp;self.xp      = <span class="code-str">"1+ ano web institucional"</span>
+<br />
+<br />&nbsp;&nbsp;&nbsp;&nbsp;self.frontend = [
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">"HTML"</span>, <span class="code-str">"CSS"</span>, <span class="code-str">"JavaScript"</span>,
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">"Tailwind"</span>, <span class="code-str">"DaisyUI"</span>
+<br />&nbsp;&nbsp;&nbsp;&nbsp;]
+<br />&nbsp;&nbsp;&nbsp;&nbsp;self.backend  = [
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">"Python"</span>, <span class="code-str">"Flask"</span>, <span class="code-str">"SQL"</span>
+<br />&nbsp;&nbsp;&nbsp;&nbsp;]
+<br />
+<br />&nbsp;&nbsp;<span class="code-kw">def</span> <span class="code-fn">get_result</span>(self, client):
+<br />&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-kw">return</span> <span class="code-str">f"Site que <span class="code-fn">converte</span> 🚀"</span>
+<br /><br />
+<span class="code-cm"># Output: Site moderno, rápido e profissional ✅</span>
+          </div>
+        </div>
+
+        <!-- Floating badges -->
+        <div class="absolute -top-4 -right-4 bg-violet/20 border border-violet/40 rounded-xl px-3 py-2 backdrop-blur-sm"
+             data-aos="zoom-in" data-aos-delay="700">
+          <p class="text-xs font-mono text-violet-light">⚡ Flask + Python</p>
+        </div>
+        <div class="absolute -bottom-4 -left-4 bg-cyan/10 border border-cyan/30 rounded-xl px-3 py-2 backdrop-blur-sm"
+             data-aos="zoom-in" data-aos-delay="800">
+          <p class="text-xs font-mono text-cyan-light">🎨 Tailwind CSS</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom fade -->
+  <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-bg to-transparent pointer-events-none z-10"></div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     STATS
+══════════════════════════════════════ -->
+<section class="py-12 px-4 sm:px-6 border-y border-border">
+  <div class="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-5">
+    <div class="stat-card p-5 text-center" data-aos="zoom-in" data-aos-delay="0">
+      <p class="text-3xl font-bold text-white mb-1"><span class="counter" data-target="1">0</span>+ ano</p>
+      <p class="text-xs text-slate tracking-wider uppercase">Experiência Profissional</p>
+    </div>
+    <div class="stat-card p-5 text-center" data-aos="zoom-in" data-aos-delay="100">
+      <p class="text-3xl font-bold text-white mb-1"><span class="counter" data-target="30">0</span>+</p>
+      <p class="text-xs text-slate tracking-wider uppercase">Projetos Entregues</p>
+    </div>
+    <div class="stat-card p-5 text-center" data-aos="zoom-in" data-aos-delay="200">
+      <p class="text-3xl font-bold text-white mb-1"><span class="counter" data-target="3">0</span></p>
+      <p class="text-xs text-slate tracking-wider uppercase">Formações Acadêmicas</p>
+    </div>
+    <div class="stat-card p-5 text-center" data-aos="zoom-in" data-aos-delay="300">
+      <p class="text-3xl font-bold text-white mb-1"><span class="counter" data-target="100">0</span>%</p>
+      <p class="text-xs text-slate tracking-wider uppercase">Compromisso com entrega</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SOBRE
+══════════════════════════════════════ -->
+<section id="sobre" class="py-20 sm:py-28 px-4 sm:px-6 relative overflow-hidden">
+  <div class="orb orb-c w-96 h-96 top-0 right-0 opacity-50"></div>
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-center relative z-10">
+
+    <!-- Avatar / card visual -->
+    <div data-aos="fade-right" data-aos-duration="900">
+      <div class="relative max-w-sm mx-auto lg:mx-100 ">
+        <!-- Foto placeholder — troque pelo seu src real -->
+        <div class="rounded-2xl overflow-hidden border border-border glow-border-v aspect-[4/5] bg-surface flex items-center justify-center">
+          <img src="WhatsApp Image 2026-03-23 at 11.01.01.jpeg"
+               alt="Guilherme Macena – Desenvolvedor Full Stack em São Paulo SP"
+               class="w-50 h-30 object-cover object-top "
+               loading="lazy" />
+        </div>
+        <!-- Info floating -->
+        <div class="absolute -bottom-5 -right-5 bg-card border border-border rounded-xl p-4 shadow-card backdrop-blur-sm"
+             data-aos="zoom-in" data-aos-delay="400">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-grad-main rounded-lg flex items-center justify-center shadow-violet">
+              <i class="fa-solid fa-graduation-cap text-white text-sm"></i>
+            </div>
+            <div>
+              <p class="text-white text-xs font-bold">ADS + 2 Pós-Grad.</p>
+              <p class="text-slate text-xs">Formação completa</p>
+            </div>
+          </div>
+        </div>
+        <div class="absolute -top-5 -left-5 bg-card border border-border rounded-xl p-4 shadow-card backdrop-blur-sm"
+             data-aos="zoom-in" data-aos-delay="300">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-grad-main rounded-lg flex items-center justify-center shadow-cyan">
+              <i class="fa-solid fa-location-dot text-white text-sm"></i>
+            </div>
+            <div>
+              <p class="text-white text-xs font-bold">São Paulo – SP</p>
+              <p class="text-slate text-xs">Atende todo Brasil 🇧🇷</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Texto -->
+    <div data-aos="fade-left" data-aos-duration="900">
+      <div class="badge-tech mb-5">
+        <i class="fa-solid fa-user-tie text-xs"></i> Sobre mim
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white leading-tight mb-5">
+        Desenvolvimento web que<br /><span class="text-grad">gera resultado real</span>
+      </h2>
+      <p class="text-slate-light text-sm leading-relaxed mb-4">
+        Sou Guilherme Macena, desenvolvedor Full Stack. Formado em <strong class="text-white">Análise e Desenvolvimento de Sistemas</strong>, com pós-graduação em <strong class="text-violet-light">Desenvolvimento Back-end</strong> e <strong class="text-cyan-light">Desenvolvimento Front-end</strong>.
+      </p>
+      <p class="text-slate-light text-sm leading-relaxed mb-4">
+        Atuo há mais de 1 ano como desenvolvedor web de sites institucionais para escolas e já entreguei projetos de <strong class="text-white">sistemas robustos</strong> com controle de acesso, painéis administrativos, APIs e integração com bancos de dados.
+      </p>
+      <p class="text-slate-light text-sm leading-relaxed mb-8">
+        Minha especialidade atual é criar <strong class="text-white">sites profissionais de alta conversão</strong> para <strong class="text-violet-light">clínicas odontológicas</strong> e <strong class="text-cyan-light">clínicas estéticas</strong> — entregando páginas que aparecem no Google, convencem o cliente e geram agendamentos.
+      </p>
+
+      <!-- Tags rápidas -->
+      <div class="flex flex-wrap gap-2 mb-8 text-xs">
+        <span class="bg-violet/10 border border-violet/30 text-violet-light px-3 py-1.5 rounded-lg font-semibold">🎓 Análise e Des. de Sistemas</span>
+        <span class="bg-violet/10 border border-violet/30 text-violet-light px-3 py-1.5 rounded-lg font-semibold">📜 Pós Back-end</span>
+        <span class="bg-cyan/10 border border-cyan/30 text-cyan-light px-3 py-1.5 rounded-lg font-semibold">📜 Pós Front-end</span>
+        <span class="bg-surface border border-border text-slate-light px-3 py-1.5 rounded-lg font-semibold">📍 São Paulo – SP</span>
+        <span class="bg-surface border border-border text-slate-light px-3 py-1.5 rounded-lg font-semibold">💼 Disponível p/ CLT/PJ</span>
+      </div>
+
+      <div class="flex gap-3 flex-wrap">
+        <a href="https://www.linkedin.com/in/guilherme-macena-2157a618a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener"
+           class="btn-outline-grad text-sm py-2.5 px-5">
+          <i class="fa-brands fa-linkedin text-sm"></i> LinkedIn
+        </a>
+        <a href="https://github.com/raiom2001?tab=repositories" target="_blank" rel="noopener"
+           class="btn-outline-grad text-sm py-2.5 px-5">
+          <i class="fa-brands fa-github text-sm"></i> GitHub
+        </a>
+        <a href="#contato" class="btn-grad text-sm py-2.5 px-5">
+          <i class="fa-solid fa-handshake text-xs"></i> Vamos Conversar
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sec-div mx-auto max-w-7xl px-6"></div>
+
+
+<!-- ══════════════════════════════════════
+     HABILIDADES
+══════════════════════════════════════ -->
+<section id="habilidades" class="py-20 sm:py-28 px-4 sm:px-6 relative overflow-hidden">
+  <div class="orb orb-v w-80 h-80 bottom-0 left-0 opacity-40"></div>
+  <div class="max-w-7xl mx-auto relative z-10">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="badge-tech mb-4 mx-auto w-fit"><i class="fa-solid fa-code text-xs"></i> Tecnologias</div>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mb-3">
+        Stack <span class="text-grad">técnico completo</span>
+      </h2>
+      <p class="text-slate text-sm max-w-lg mx-auto">Domínio do front ao back — entrego a solução inteira sem depender de terceiros.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10 mb-14">
+
+      <!-- Front-end -->
+      <div data-aos="fade-right" data-aos-duration="800">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 bg-cyan/10 border border-cyan/30 rounded-xl flex items-center justify-center">
+            <i class="fa-solid fa-palette" style="color:#06B6D4;"></i>
+          </div>
+          <div>
+            <h3 class="text-white font-bold text-base">Front-end</h3>
+            <p class="text-slate text-xs">Interface · Design · Experiência</p>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between text-xs mb-1.5"><span class="text-slate-light font-semibold">HTML5 & CSS3</span><span class="text-cyan-light font-mono">95%</span></div>
+            <div class="prog-bar"><div class="prog-fill" data-w="0.95"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1.5"><span class="text-slate-light font-semibold">JavaScript</span><span class="text-cyan-light font-mono">82%</span></div>
+            <div class="prog-bar"><div class="prog-fill" data-w="0.82"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1.5"><span class="text-slate-light font-semibold">Tailwind CSS</span><span class="text-cyan-light font-mono">90%</span></div>
+            <div class="prog-bar"><div class="prog-fill" data-w="0.90"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1.5"><span class="text-slate-light font-semibold">DaisyUI / UI Components</span><span class="text-cyan-light font-mono">85%</span></div>
+            <div class="prog-bar"><div class="prog-fill" data-w="0.85"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Back-end -->
+      <div data-aos="fade-left" data-aos-duration="800">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 bg-violet/10 border border-violet/30 rounded-xl flex items-center justify-center">
+            <i class="fa-solid fa-server" style="color:#A78BFA;"></i>
+          </div>
+          <div>
+            <h3 class="text-white font-bold text-base">Back-end</h3>
+            <p class="text-slate text-xs">Lógica · Banco de Dados · API</p>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between text-xs mb-1.5"><span class="text-slate-light font-semibold">Python</span><span class="text-violet-light font-mono">88%</span></div>
+            <div class="prog-bar"><div class="prog-fill" data-w="0.88"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1.5"><span class="text-slate-light font-semibold">Flask Framework</span><span class="text-violet-light font-mono">85%</span></div>
+            <div class="prog-bar"><div class="prog-fill" data-w="0.85"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1.5"><span class="text-slate-light font-semibold">SQL (SQLite / PostgreSQL)</span><span class="text-violet-light font-mono">80%</span></div>
+            <div class="prog-bar"><div class="prog-fill" data-w="0.80"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1.5"><span class="text-slate-light font-semibold">APIs REST & Integração</span><span class="text-violet-light font-mono">78%</span></div>
+            <div class="prog-bar"><div class="prog-fill" data-w="0.78"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pills visuais -->
+    <div class="flex flex-wrap gap-2.5 justify-center" data-aos="fade-up" data-aos-delay="200">
+      <span class="skill-pill front"><i class="fa-brands fa-html5 text-orange-400"></i> HTML5</span>
+      <span class="skill-pill front"><i class="fa-brands fa-css3-alt text-blue-400"></i> CSS3</span>
+      <span class="skill-pill front"><i class="fa-brands fa-js text-yellow-400"></i> JavaScript</span>
+      <span class="skill-pill front"><i class="fa-solid fa-wind text-cyan-400"></i> Tailwind</span>
+      <span class="skill-pill front"><i class="fa-solid fa-layer-group text-cyan-300"></i> DaisyUI</span>
+      <span class="skill-pill"><i class="fa-brands fa-python text-yellow-300"></i> Python</span>
+      <span class="skill-pill"><i class="fa-solid fa-flask text-violet-light"></i> Flask</span>
+      <span class="skill-pill"><i class="fa-solid fa-database text-violet-light"></i> SQL</span>
+      <span class="skill-pill"><i class="fa-solid fa-database text-blue-300"></i> PostgreSQL</span>
+      <span class="skill-pill front"><i class="fa-brands fa-git-alt text-orange-400"></i> Git</span>
+      <span class="skill-pill front"><i class="fa-brands fa-github text-white"></i> GitHub</span>
+      <span class="skill-pill"><i class="fa-solid fa-magnifying-glass text-green-400"></i> SEO</span>
+      <span class="skill-pill front"><i class="fa-solid fa-mobile-screen text-cyan-light"></i> Responsivo</span>
+      <span class="skill-pill front"><i class="fa-brands fa-figma text-pink-400"></i> Figma</span>
+    </div>
+  </div>
+</section>
+
+<div class="sec-div mx-auto max-w-7xl px-6"></div>
+
+
+<!-- ══════════════════════════════════════
+     SERVIÇOS (para clientes comerciantes)
+══════════════════════════════════════ -->
+<section id="servicos" class="py-20 sm:py-28 px-4 sm:px-6 relative overflow-hidden">
+  <div class="orb orb-c w-96 h-96 top-0 right-0 opacity-30"></div>
+  <div class="max-w-7xl mx-auto relative z-10">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="badge-tech mb-4 mx-auto w-fit"><i class="fa-solid fa-briefcase text-xs"></i> O que faço</div>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mb-3">
+        Soluções digitais para<br /><span class="text-grad">sua clínica ou empresa</span>
+      </h2>
+      <p class="text-slate text-sm max-w-xl mx-auto">Sem complicação técnica: você me conta o que precisa, eu entrego um site que aparece no Google e traz clientes.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Landing Page -->
+      <div class="proj-card p-6" data-aos="fade-up" data-aos-delay="0">
+        <div class="w-12 h-12 bg-grad-main rounded-xl flex items-center justify-center mb-4 shadow-violet">
+          <i class="fa-solid fa-rocket text-white"></i>
+        </div>
+        <h3 class="text-white font-bold text-lg mb-2">Landing Page de Conversão</h3>
+        <p class="text-slate text-sm leading-relaxed mb-4">Página única, focada em <strong class="text-white">transformar visitas em clientes</strong>. Com botão WhatsApp, SEO otimizado, depoimentos e formulário de agendamento.</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">Tailwind</span>
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">SEO</span>
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">WhatsApp API</span>
+        </div>
+      </div>
+
+      <!-- Site Institucional -->
+      <div class="proj-card p-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="w-12 h-12 bg-grad-main rounded-xl flex items-center justify-center mb-4 shadow-violet">
+          <i class="fa-solid fa-building text-white"></i>
+        </div>
+        <h3 class="text-white font-bold text-lg mb-2">Site Institucional Completo</h3>
+        <p class="text-slate text-sm leading-relaxed mb-4">Site com múltiplas páginas, blog, galeria de resultados, equipe, serviços e contato. <strong class="text-white">Gerenciável sem programação</strong> quando necessário.</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">HTML/CSS/JS</span>
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">Flask</span>
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">SEO</span>
+        </div>
+      </div>
+
+      <!-- Sistema Web -->
+      <div class="proj-card p-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="w-12 h-12 bg-grad-main rounded-xl flex items-center justify-center mb-4 shadow-violet">
+          <i class="fa-solid fa-gears text-white"></i>
+        </div>
+        <h3 class="text-white font-bold text-lg mb-2">Sistema Web Personalizado</h3>
+        <p class="text-slate text-sm leading-relaxed mb-4">Sistemas com login, painel admin, controle de pacientes/agendamentos e relatórios. <strong class="text-white">Ideal para automatizar processos internos.</strong></p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">Python</span>
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">Flask</span>
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">SQL</span>
+        </div>
+      </div>
+
+      <!-- Clínica Odonto -->
+      <div class="proj-card p-6" data-aos="fade-up" data-aos-delay="0">
+        <div class="w-12 h-12 bg-grad-main rounded-xl flex items-center justify-center mb-4 shadow-cyan">
+          <i class="fa-solid fa-tooth text-white"></i>
+        </div>
+        <h3 class="text-white font-bold text-lg mb-2">Site para Dentistas</h3>
+        <p class="text-slate text-sm leading-relaxed mb-4">Sites especializados para clínicas odontológicas: SEO local, schema de dentista, depoimentos, tratamentos e botão de agendamento. <strong class="text-white">Mais pacientes pelo Google.</strong></p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">SEO Local</span>
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">Schema.org</span>
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">AOS</span>
+        </div>
+      </div>
+
+      <!-- Clínica Estética -->
+      <div class="proj-card p-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="w-12 h-12 bg-grad-main rounded-xl flex items-center justify-center mb-4 shadow-cyan">
+          <i class="fa-solid fa-spa text-white"></i>
+        </div>
+        <h3 class="text-white font-bold text-lg mb-2">Site para Estética</h3>
+        <p class="text-slate text-sm leading-relaxed mb-4">Sites elegantes para clínicas de estética: galeria antes/depois, serviços, depoimentos e integração com WhatsApp. <strong class="text-white">Design que encanta e converte.</strong></p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">Tailwind</span>
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">DaisyUI</span>
+          <span class="text-xs bg-cyan/10 border border-cyan/20 text-cyan-light px-2 py-1 rounded-md font-mono">Google Fonts</span>
+        </div>
+      </div>
+
+      <!-- Manutenção -->
+      <div class="proj-card p-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="w-12 h-12 bg-grad-main rounded-xl flex items-center justify-center mb-4 shadow-violet">
+          <i class="fa-solid fa-screwdriver-wrench text-white"></i>
+        </div>
+        <h3 class="text-white font-bold text-lg mb-2">Manutenção & Suporte</h3>
+        <p class="text-slate text-sm leading-relaxed mb-4">Atualização de conteúdo, correção de bugs, melhora de performance e segurança. <strong class="text-white">Suporte contínuo para seu site funcionar sempre perfeitamente.</strong></p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">Suporte</span>
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">Performance</span>
+          <span class="text-xs bg-violet/10 border border-violet/20 text-violet-light px-2 py-1 rounded-md font-mono">SEO</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA serviços -->
+    <div class="text-center mt-12" data-aos="fade-up">
+      <p class="text-slate text-sm mb-4">Tem um projeto diferente? Vamos conversar sem compromisso.</p>
+      <a href="https://wa.me/5521969853839?text=Olá%20Guilherme!%20Tenho%20interesse%20em%20um%20site%20para%20minha%20clínica."
+         target="_blank" rel="noopener"
+         class="btn-grad text-sm">
+        <i class="fa-brands fa-whatsapp text-base"></i>
+        Solicitar Orçamento Gratuito
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="sec-div mx-auto max-w-7xl px-6"></div>
+
+
+<!-- ══════════════════════════════════════
+     PORTFÓLIO
+══════════════════════════════════════ -->
+<section id="portfolio" class="py-20 sm:py-28 px-4 sm:px-6 relative overflow-hidden">
+  <div class="orb orb-v w-96 h-96 top-1/2 right-0 opacity-30"></div>
+  <div class="max-w-7xl mx-auto relative z-10">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="badge-tech mb-4 mx-auto w-fit"><i class="fa-solid fa-folder-open text-xs"></i> Projetos</div>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mb-3">
+        Portfólio de <span class="text-grad">projetos reais</span>
+      </h2>
+      <p class="text-slate text-sm max-w-lg mx-auto">Veja na prática os sites que desenvolvi. Clique em cada card para visitar o projeto.</p>
+    </div>
+
+    <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║  INSTRUÇÃO: Para adicionar seus projetos, copie um dos  ║
+    ║  blocos <article> abaixo e substitua:                   ║
+    ║  • data-url → URL do seu projeto (ex-iframe preview)    ║
+    ║  • src do img → print/og do projeto                     ║
+    ║  • Textos: título, tags, descrição e link               ║
+    ╚══════════════════════════════════════════════════════════╝
+    -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <!-- PROJETO 1 — Preview via iframe -->
+      <article class="proj-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="proj-iframe-wrap">
+          <!-- Substitua o src pela URL do seu projeto -->
+          <iframe src="https://estetica1-kappa.vercel.app/" title="Preview do Projeto 1 – Clínica Estética" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
+          <a href="https://estetica1-kappa.vercel.app/ target="_blank" rel="noopener" class="proj-iframe-overlay" aria-label="Visitar projeto"></a>
+          <div class="absolute top-3 left-3 z-2">
+            <span class="text-[0.65rem] font-bold tracking-widest uppercase bg-violet/80 backdrop-blur-sm text-white px-2.5 py-1 rounded-full">Estética</span>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-white font-bold mb-1.5">Clínica Estética</h3>
+          <p class="text-slate text-xs leading-relaxed mb-3">Landing page completa com SEO 100, AOS, schema.org e botão WhatsApp flutuante. Foco em conversão para clínica de estética.</p>
+          <div class="flex flex-wrap gap-1.5 mb-4">
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">Tailwind</span>
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">HTML</span>
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">JS</span>
+          </div>
+          <div class="flex gap-2">
+            <a href="https://estetica1-kappa.vercel.app/" target="_blank" rel="noopener"
+               class="flex-1 text-center py-2 text-xs font-bold rounded-lg border border-border text-slate hover:border-violet hover:text-violet-light transition-all">
+              <i class="fa-solid fa-eye mr-1"></i> Ver Site
+            </a>
+            <a href="https://github.com/raiom2001/estetica1" target="_blank" rel="noopener"
+               class="w-9 h-9 flex items-center justify-center rounded-lg border border-border text-slate hover:border-violet hover:text-violet-light transition-all text-xs">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 2 -->
+      <article class="proj-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="proj-iframe-wrap">
+          <iframe src="https://estetica2-iota.vercel.app/" title="Preview do Projeto 2 – Dentista" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
+          <a href="https://estetica2-iota.vercel.app/" target="_blank" rel="noopener" class="proj-iframe-overlay" aria-label="Visitar projeto"></a>
+          <div class="absolute top-3 left-3 z-2">
+            <span class="text-[0.65rem] font-bold tracking-widest uppercase bg-cyan/80 backdrop-blur-sm text-white px-2.5 py-1 rounded-full">Estética</span>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-white font-bold mb-1.5">Clínica Estética</h3>
+          <p class="text-slate text-xs leading-relaxed mb-3">Landing page completa com SEO 100, AOS, schema.org e botão WhatsApp flutuante. Foco em conversão para clínica de estética.</p>
+          <div class="flex flex-wrap gap-1.5 mb-4">
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">Tailwind</span>
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">HTML</span>
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">JS</span>
+          </div>
+          <div class="flex gap-2">
+            <a href="https://estetica2-iota.vercel.app/" target="_blank" rel="noopener"
+               class="flex-1 text-center py-2 text-xs font-bold rounded-lg border border-border text-slate hover:border-cyan hover:text-cyan-light transition-all">
+              <i class="fa-solid fa-eye mr-1"></i> Ver Site
+            </a>
+            <a href="https://github.com/raiom2001/estetica2" target="_blank" rel="noopener"
+               class="w-9 h-9 flex items-center justify-center rounded-lg border border-border text-slate hover:border-cyan hover:text-cyan-light transition-all text-xs">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 3 -->
+      <article class="proj-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="proj-iframe-wrap">
+          <iframe src="https://dentista1-kappa.vercel.app/" title="Preview do Projeto 3 – Sistema Web" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
+          <a href="https://dentista1-kappa.vercel.app/" target="_blank" rel="noopener" class="proj-iframe-overlay" aria-label="Visitar projeto"></a>
+          <div class="absolute top-3 left-3 z-2">
+            <span class="text-[0.65rem] font-bold tracking-widest uppercase bg-violet/80 backdrop-blur-sm text-white px-2.5 py-1 rounded-full">Odontologia</span>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-white font-bold mb-1.5">Clinica odontologica</h3>
+          <p class="text-slate text-xs leading-relaxed mb-3">Site para conversão de novos pacientes com tecnicas de marketing digital.</p>
+          <div class="flex flex-wrap gap-1.5 mb-4">
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">HTML</span>
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">Tailwind</span>
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">JS</span>
+          </div>
+          <div class="flex gap-2">
+            <a href="hhttps://dentista1-kappa.vercel.app/" target="_blank" rel="noopener"
+               class="flex-1 text-center py-2 text-xs font-bold rounded-lg border border-border text-slate hover:border-violet hover:text-violet-light transition-all">
+              <i class="fa-solid fa-eye mr-1"></i> Ver Site
+            </a>
+            <a href="https://github.com/raiom2001/dentista1" target="_blank" rel="noopener"
+               class="w-9 h-9 flex items-center justify-center rounded-lg border border-border text-slate hover:border-violet hover:text-violet-light transition-all text-xs">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 4 -->
+      <article class="proj-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="proj-iframe-wrap">
+          <iframe src="https://dentista2-mu.vercel.app/" title="Preview do Projeto 4 – Sistema Web" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
+          <a href="https://dentista2-mu.vercel.app/" target="_blank" rel="noopener" class="proj-iframe-overlay" aria-label="Visitar projeto"></a>
+          <div class="absolute top-3 left-3 z-2">
+            <span class="text-[0.65rem] font-bold tracking-widest uppercase bg-cyan/80 backdrop-blur-sm text-white px-2.5 py-1 rounded-full">Odontologia</span>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-white font-bold mb-1.5">Clinica odontologica</h3>
+          <p class="text-slate text-xs leading-relaxed mb-3">Site para conversão de novos pacientes com tecnicas de marketing digital.</p>
+          <div class="flex flex-wrap gap-1.5 mb-4">
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">HTML</span>
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">Tailwind</span>
+            <span class="text-xs bg-card border border-border text-slate-light px-2 py-1 rounded font-mono">JS</span>
+          </div>
+          <div class="flex gap-2">
+            <a href="https://dentista2-mu.vercel.app/" target="_blank" rel="noopener"
+               class="flex-1 text-center py-2 text-xs font-bold rounded-lg border border-border text-slate hover:border-violet hover:text-violet-light transition-all">
+              <i class="fa-solid fa-eye mr-1"></i> Ver Site
+            </a>
+            <a href="https://github.com/raiom2001/dentista2" target="_blank" rel="noopener"
+               class="w-9 h-9 flex items-center justify-center rounded-lg border border-border text-slate hover:border-violet hover:text-violet-light transition-all text-xs">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Botão ver mais no GitHub -->
+    <div class="text-center mt-10" data-aos="fade-up">
+      <a href="https://github.com/raiom2001?tab=repositories" target="_blank" rel="noopener"
+         class="btn-outline-grad text-sm">
+        <i class="fa-brands fa-github"></i> Ver mais no GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="sec-div mx-auto max-w-7xl px-6"></div>
+
+
+<!-- ══════════════════════════════════════
+     FORMAÇÃO & TIMELINE
+══════════════════════════════════════ -->
+<section id="formacao" class="py-20 sm:py-28 px-4 sm:px-6 relative overflow-hidden">
+  <div class="orb orb-v w-72 h-72 top-0 left-1/2 opacity-25"></div>
+  <div class="max-w-3xl mx-auto relative z-10">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="badge-tech mb-4 mx-auto w-fit"><i class="fa-solid fa-graduation-cap text-xs"></i> Formação</div>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mb-3">
+        Trajetória <span class="text-grad">acadêmica & profissional</span>
+      </h2>
+    </div>
+
+    <div class="space-y-0">
+
+      <!-- Item 1 -->
+      <div class="flex gap-5 items-start" data-aos="fade-right" data-aos-delay="0">
+        <div class="flex flex-col items-center flex-shrink-0 mt-1">
+          <div class="tl-dot"></div>
+          <div class="tl-line h-16 mt-1"></div>
+        </div>
+        <div class="pb-8">
+          <span class="text-xs font-mono text-cyan bg-cyan/10 border border-cyan/20 px-2.5 py-0.5 rounded-full mb-2 inline-block">2024 – atual</span>
+          <h4 class="text-white font-bold mb-1">Desenvolvedor Web Institucional</h4>
+          <p class="text-slate text-xs leading-relaxed">Desenvolvimento e manutenção de sistemas web para escolas e instituições educacionais. Front-end com Tailwind, back-end com Python/Flask e banco de dados relacional.</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="flex gap-5 items-start" data-aos="fade-right" data-aos-delay="100">
+        <div class="flex flex-col items-center flex-shrink-0 mt-1">
+          <div class="tl-dot"></div>
+          <div class="tl-line h-16 mt-1"></div>
+        </div>
+        <div class="pb-8">
+          <span class="text-xs font-mono text-violet bg-violet/10 border border-violet/20 px-2.5 py-0.5 rounded-full mb-2 inline-block">Concluída</span>
+          <h4 class="text-white font-bold mb-1">Pós-graduação em Desenvolvimento Front-end</h4>
+          <p class="text-slate text-xs leading-relaxed">Especialização em interfaces modernas, acessibilidade, performance web, frameworks CSS e boas práticas de UX/UI.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="flex gap-5 items-start" data-aos="fade-right" data-aos-delay="200">
+        <div class="flex flex-col items-center flex-shrink-0 mt-1">
+          <div class="tl-dot"></div>
+          <div class="tl-line h-16 mt-1"></div>
+        </div>
+        <div class="pb-8">
+          <span class="text-xs font-mono text-violet bg-violet/10 border border-violet/20 px-2.5 py-0.5 rounded-full mb-2 inline-block">Concluída</span>
+          <h4 class="text-white font-bold mb-1">Pós-graduação em Desenvolvimento Back-end</h4>
+          <p class="text-slate text-xs leading-relaxed">Especialização em arquitetura de APIs REST, autenticação, bancos de dados relacionais e não-relacionais, deploy e segurança.</p>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="flex gap-5 items-start" data-aos="fade-right" data-aos-delay="300">
+        <div class="flex flex-col items-center flex-shrink-0 mt-1">
+          <div class="tl-dot"></div>
+        </div>
+        <div>
+          <span class="text-xs font-mono text-cyan bg-cyan/10 border border-cyan/20 px-2.5 py-0.5 rounded-full mb-2 inline-block">Concluída</span>
+          <h4 class="text-white font-bold mb-1">Graduação — Análise e Desenvolvimento de Sistemas (ADS)</h4>
+          <p class="text-slate text-xs leading-relaxed">Base sólida em lógica de programação, algoritmos, banco de dados, engenharia de software, redes e desenvolvimento web full stack.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Certificados / Badges -->
+    <div class="grid grid-cols-3 gap-4 mt-12" data-aos="fade-up">
+      <div class="stat-card p-4 text-center">
+        <i class="fa-solid fa-graduation-cap text-2xl mb-2" style="color:#A78BFA;"></i>
+        <p class="text-white text-xs font-bold">Graduação</p>
+        <p class="text-slate text-xs">ADS</p>
+      </div>
+      <div class="stat-card p-4 text-center">
+        <i class="fa-solid fa-certificate text-2xl mb-2" style="color:#06B6D4;"></i>
+        <p class="text-white text-xs font-bold">Pós Back-end</p>
+        <p class="text-slate text-xs">Concluída</p>
+      </div>
+      <div class="stat-card p-4 text-center">
+        <i class="fa-solid fa-certificate text-2xl mb-2" style="color:#A78BFA;"></i>
+        <p class="text-white text-xs font-bold">Pós Front-end</p>
+        <p class="text-slate text-xs">Concluída</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sec-div mx-auto max-w-7xl px-6"></div>
+
+
+<!-- ══════════════════════════════════════
+     CONTATO
+══════════════════════════════════════ -->
+<section id="contato" class="py-20 sm:py-28 px-4 sm:px-6 relative overflow-hidden">
+  <div class="orb orb-c w-80 h-80 bottom-0 left-0 opacity-30"></div>
+  <div class="max-w-5xl mx-auto relative z-10">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="badge-tech mb-4 mx-auto w-fit"><i class="fa-solid fa-paper-plane text-xs"></i> Contato</div>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mb-3">
+        Vamos construir algo<br /><span class="text-grad">incrível juntos?</span>
+      </h2>
+      <p class="text-slate text-sm max-w-md mx-auto">Seja para um site novo, uma vaga de emprego ou apenas trocar ideia — minha caixa de entrada está aberta.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-5 gap-10">
+
+      <!-- Info lateral -->
+      <div class="lg:col-span-2 space-y-5" data-aos="fade-right">
+
+        <a href="https://wa.me/5521969853839" target="_blank" rel="noopener"
+           class="flex items-center gap-4 bg-card border border-border rounded-xl p-4 hover:border-violet transition-all group">
+          <div class="w-11 h-11 bg-green-500/20 border border-green-500/30 rounded-xl flex items-center justify-center group-hover:bg-green-500/30 transition-colors">
+            <i class="fa-brands fa-whatsapp text-green-400 text-lg"></i>
+          </div>
+          <div>
+            <p class="text-white font-semibold text-sm">WhatsApp</p>
+            <p class="text-slate text-xs">(21) 96985-3839</p>
+          </div>
+          <i class="fa-solid fa-arrow-right ml-auto text-xs text-slate group-hover:text-violet transition-colors"></i>
+        </a>
+
+        <a href="mailto:guilhermemaceba37@gemail.com"
+           class="flex items-center gap-4 bg-card border border-border rounded-xl p-4 hover:border-violet transition-all group">
+          <div class="w-11 h-11 bg-violet/10 border border-violet/30 rounded-xl flex items-center justify-center group-hover:bg-violet/20 transition-colors">
+            <i class="fa-solid fa-envelope text-violet-light text-lg"></i>
+          </div>
+          <div>
+            <p class="text-white font-semibold text-sm">E-mail</p>
+            <p class="text-slate text-xs">guilhermemaceba37@gemail.com</p>
+          </div>
+          <i class="fa-solid fa-arrow-right ml-auto text-xs text-slate group-hover:text-violet transition-colors"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/guilherme-macena-2157a618a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener"
+           class="flex items-center gap-4 bg-card border border-border rounded-xl p-4 hover:border-cyan transition-all group">
+          <div class="w-11 h-11 bg-blue-500/10 border border-blue-500/20 rounded-xl flex items-center justify-center group-hover:bg-blue-500/20 transition-colors">
+            <i class="fa-brands fa-linkedin text-blue-400 text-lg"></i>
+          </div>
+          <div>
+            <p class="text-white font-semibold text-sm">LinkedIn</p>
+            <p class="text-slate text-xs">in/guilherme-macena</p>
+          </div>
+          <i class="fa-solid fa-arrow-right ml-auto text-xs text-slate group-hover:text-cyan transition-colors"></i>
+        </a>
+
+        <a href="https://github.com/raiom2001?tab=repositories" target="_blank" rel="noopener"
+           class="flex items-center gap-4 bg-card border border-border rounded-xl p-4 hover:border-violet transition-all group">
+          <div class="w-11 h-11 bg-surface border border-border rounded-xl flex items-center justify-center group-hover:bg-violet/10 transition-colors">
+            <i class="fa-brands fa-github text-white text-lg"></i>
+          </div>
+          <div>
+            <p class="text-white font-semibold text-sm">GitHub</p>
+            <p class="text-slate text-xs">github.com/raiom2001</p>
+          </div>
+          <i class="fa-solid fa-arrow-right ml-auto text-xs text-slate group-hover:text-violet transition-colors"></i>
+        </a>
+
+        <div class="bg-card border border-border rounded-xl p-4">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+            <span class="text-green-400 text-xs font-semibold">Disponível agora</span>
+          </div>
+          <p class="text-slate text-xs leading-relaxed">Aberto para projetos freelance, CLT e PJ. Respondo em até 24h.</p>
+        </div>
+      </div>
+
+      <!-- Formulário -->
+      <div class="lg:col-span-3" data-aos="fade-left">
+        <div class="bg-card border border-border rounded-2xl p-7 glow-border-v">
+          <h3 class="text-white font-bold text-xl mb-1">Enviar mensagem</h3>
+          <p class="text-slate text-xs mb-6">Preencha e te respondo pelo WhatsApp em minutos.</p>
+
+          <form class="space-y-4" onsubmit="return sendMsg(event)">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-light mb-1.5 tracking-wide">Nome *</label>
+                <input type="text" id="c-nome" required placeholder="Seu nome" class="f-in" autocomplete="name" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-light mb-1.5 tracking-wide">WhatsApp *</label>
+                <input type="tel" id="c-tel" required placeholder="(21) 96985-3839" class="f-in" autocomplete="tel" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-light mb-1.5 tracking-wide">Assunto</label>
+              <select id="c-assunto" class="f-in">
+                <option value="">Selecione...</option>
+                <option>Quero um site para minha clínica</option>
+                <option>Quero um sistema web personalizado</option>
+                <option>Proposta de emprego (CLT)</option>
+                <option>Proposta de emprego (PJ/Freelance)</option>
+                <option>Manutenção de site existente</option>
+                <option>Outro assunto</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-light mb-1.5 tracking-wide">Mensagem</label>
+              <textarea id="c-msg" rows="4" placeholder="Descreva o que você precisa..." class="f-in resize-none"></textarea>
+            </div>
+            <button type="submit" class="btn-grad w-full justify-center text-sm">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              Enviar via WhatsApp
+            </button>
+            <p class="text-slate text-xs text-center">
+              <i class="fa-solid fa-lock text-xs mr-1"></i>
+              Dados protegidos · Nada de spam
+            </p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="border-t border-border">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 flex flex-col sm:flex-row justify-between items-center gap-5">
+    <div class="flex items-center gap-2.5">
+      <div class="w-7 h-7 rounded-lg bg-grad-main flex items-center justify-center">
+        <span class="font-mono text-white text-xs font-bold">&lt;/&gt;</span>
+      </div>
+      <span class="text-sm font-bold text-white">Guilherme <span class="text-grad">Macena</span></span>
+    </div>
+    <p class="text-slate text-xs text-center">© 2026 Guilherme Macena · Desenvolvedor Full Stack · São Paulo-SP</p>
+    <div class="flex gap-3">
+      <a href="https://www.linkedin.com/in/guilherme-macena-2157a618a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener" aria-label="LinkedIn"
+         class="w-8 h-8 rounded-lg bg-surface border border-border flex items-center justify-center text-slate hover:text-violet hover:border-violet transition-all">
+        <i class="fa-brands fa-linkedin text-xs"></i>
+      </a>
+      <a href="https://github.com/raiom2001?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub"
+         class="w-8 h-8 rounded-lg bg-surface border border-border flex items-center justify-center text-slate hover:text-violet hover:border-violet transition-all">
+        <i class="fa-brands fa-github text-xs"></i>
+      </a>
+      <a href="https://wa.me/5521969853839" target="_blank" rel="noopener" aria-label="WhatsApp"
+         class="w-8 h-8 rounded-lg bg-surface border border-border flex items-center justify-center text-slate hover:text-green-400 hover:border-green-400 transition-all">
+        <i class="fa-brands fa-whatsapp text-xs"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+     WHATSAPP FLOAT
+══════════════════════════════════════ -->
+<div class="wa-float">
+  <span class="wa-tip">Fale comigo agora!</span>
+  <a href="https://wa.me/5521969853839?text=Olá%20Guilherme!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar."
+     target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- Scroll Top -->
+<button id="scroll-top" class="scroll-top w-10 h-10 bg-grad-main rounded-xl flex items-center justify-center text-white shadow-violet"
+        onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Topo">
+  <i class="fa-solid fa-chevron-up text-xs"></i>
+</button>
+
+
+<!-- ══════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════ -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  // ─── AOS ────────────────────────────────────
+  AOS.init({ duration: 750, once: true, offset: 50, easing: 'ease-out-cubic' });
+
+  // ─── Navbar scroll ──────────────────────────
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+
+  // ─── Mobile menu ────────────────────────────
+  const menuBtn  = document.getElementById('menu-btn');
+  const mobMenu  = document.getElementById('mob-menu');
+  menuBtn.addEventListener('click', () => mobMenu.classList.toggle('open'));
+  mobMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobMenu.classList.remove('open')));
+
+  // ─── Scroll top ─────────────────────────────
+  const scrollBtn = document.getElementById('scroll-top');
+  window.addEventListener('scroll', () => scrollBtn.classList.toggle('show', window.scrollY > 400));
+
+  // ─── Typing effect ──────────────────────────
+  const phrases = [
+    'Desenvolvedor Full Stack',
+    'Criador de sites que vendem',
+    'Python · Flask · SQL',
+    'Tailwind · HTML · JS',
+    'Disponível para CLT & PJ',
+  ];
+  let pi = 0, ci = 0, del = false;
+  const typedEl = document.getElementById('typed');
+  function type() {
+    const cur = phrases[pi];
+    typedEl.textContent = del ? cur.substring(0, ci--) : cur.substring(0, ci++);
+    let spd = del ? 45 : 80;
+    if (!del && ci === cur.length + 1) { spd = 1800; del = true; }
+    if (del && ci === 0) { del = false; pi = (pi + 1) % phrases.length; spd = 300; }
+    setTimeout(type, spd);
+  }
+  type();
+
+  // ─── Counters ───────────────────────────────
+  function animCounter(el) {
+    const t = parseInt(el.dataset.target), dur = 1800, step = t / (dur / 16);
+    let c = 0;
+    const tm = setInterval(() => {
+      c = Math.min(c + step, t);
+      el.textContent = Math.floor(c).toLocaleString('pt-BR');
+      if (c >= t) clearInterval(tm);
+    }, 16);
+  }
+  new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { animCounter(e.target); cObs.unobserve(e.target); } });
+  }, { threshold: 0.5 }).observe;
+  const cObs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { animCounter(e.target); cObs.unobserve(e.target); } });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.counter').forEach(el => cObs.observe(el));
+
+  // ─── Progress bars ──────────────────────────
+  const pbObs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.style.transform = `scaleX(${e.target.dataset.w})`; e.target.classList.add('animate'); pbObs.unobserve(e.target); } });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.prog-fill').forEach(el => pbObs.observe(el));
+
+  // ─── Smooth scroll ──────────────────────────
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const t = document.querySelector(a.getAttribute('href'));
+      if (t) { e.preventDefault(); window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 72, behavior: 'smooth' }); }
+    });
+  });
+
+  // ─── Active nav on scroll ───────────────────
+  const secIds = ['sobre','habilidades','servicos','portfolio','formacao','contato'];
+  const navLks = document.querySelectorAll('.nav-link');
+  const secObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) navLks.forEach(l => {
+        l.style.color = l.getAttribute('href') === '#' + e.target.id ? '#A78BFA' : '';
+      });
+    });
+  }, { threshold: 0.4 });
+  secIds.forEach(id => { const el = document.getElementById(id); if (el) secObs.observe(el); });
+
+  // ─── Form → WhatsApp ────────────────────────
+  function sendMsg(e) {
+    e.preventDefault();
+    const nome    = document.getElementById('c-nome').value.trim();
+    const tel     = document.getElementById('c-tel').value.trim();
+    const assunto = document.getElementById('c-assunto').value;
+    const msg     = document.getElementById('c-msg').value.trim();
+    if (!nome || !tel) { alert('Preencha nome e WhatsApp.'); return false; }
+    const txt = [
+      `Olá, Guilherme! 👋`,``,
+      `*Nome:* ${nome}`,
+      `*Contato:* ${tel}`,
+      `*Assunto:* ${assunto || 'Não informado'}`,
+      msg ? `*Mensagem:* ${msg}` : '',
+      ``,`Vi seu portfólio e quero conversar! 🚀`
+    ].filter(Boolean).join('\n');
+    window.open(`https://wa.me/5521969853839?text=${encodeURIComponent(txt)}`, '_blank');
+    return false;
+  }
+</script>
+
+</body>
+</html>
